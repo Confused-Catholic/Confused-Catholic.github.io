@@ -93,3 +93,117 @@ By the time all was said and done, the near east wound up with three longterm ki
 - Seleucid Kingdom: This kingdom descended from Seleucus I, who took wives in both Babylonia and Syria.
 
 As previously known from Ezra and Nehemiah, the Judean people had already come home several hundred years early. The Ptolemies and Seleucids spent several centuries fighting one another. You know what sits right between the two kingdoms? Judea.
+
+The following excerpt from 1 Maccabees 1 describes the actions of Antiochus Epiphanes. Judea had lived under Seleucid rule peacefully for quite some time. Then he came to power.
+
+
+```plaintext
+
+54 Now the fifteenth day of the month Casleu, in the hundred and forty and fifth year, they set up the abomination of desolation upon the altar, and builded idol altars throughout the cities of Juda on every side;
+
+55 And burnt incense at the doors of their houses, and in the streets.
+
+56 And when they had torn in pieces the books of the law which they found, they burnt them with fire.
+
+57 And whoever was found with any the book of the testament, or if any committed to the law, the king’s commandment was, that they should put him to death.
+
+```
+
+As the horror continues, we learn about some of the first martyrs: mothers and infant children.
+
+```plaintext
+
+60 At which time according to the commandment they put to death certain women, that had caused their children to be circumcised.
+
+61 And they hanged the infants about their necks, and rifled their houses, and killed them that had circumcised them.
+
+```
+
+Others were martyred at this time to, for simply adhering to Jewish Law.
+
+```plaintext
+
+62 Howbeit many in Israel were fully resolved and confirmed in themselves not to eat any unclean thing.
+
+63 Therefore the rather to die, that they might not be defiled with meats, and that they might not profane the holy covenant: so then they died.
+
+64 And there was very great wrath upon Israel.
+
+```
+
+The Seleucids continued their horrific ways, and forced Jews to eat the meat of pig sacrifices. Mattathias of Hashmon was among the first to stand up.
+
+```plaintext
+
+18 Now therefore come you first, and fulfil the king’s commandment, like as all the heathen have done, yes, and the men of Juda also, and such as remain at Jerusalem: so shall you and your house be in the number of the king’s friends, and you and your children shall be honoured with silver and gold, and many rewards.
+
+19 Then Mattathias answered and spoke with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
+
+20 Yet will I and my sons and my brethren walk in the covenant of our fathers.
+
+21 God forbid that we should forsake the law and the ordinances.
+
+22 We will not listen to the king’s words, to go from our religion, either on the right hand, or the left.
+
+23 Now when he had left speaking these words, there came one of the Jews in the sight of all to sacrifice on the altar which was at Modin, according to the king’s commandment.
+
+24 Which thing when Mattathias saw, he was inflamed with zeal, and his reins trembled, neither could he forbear to show his anger according to judgement: therefore he ran, and killed him upon the altar.
+
+25 Also the king’s commissioner, who compelled men to sacrifice, he killed at that time, and the altar he pulled down.
+
+26 Thus dealt he zealously for the law of God like as Phinees did to Zambri the son of Salom.
+
+27 And Mattathias cried throughout the city with a loud voice, saying, Whosoever is zealous of the law, and maintains the covenant, let him follow me.
+
+```
+
+Upon these words of Mattathias of Hashmon, a revolution was born. Mattathias eventually died and his son Judas Maccabeus (Judah the Hammer) took his place and led the revolt. After many battles, the Judeans finally made their way back to Mount Zion to try and take back thge Temple.
+
+```plaintext
+
+36 Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.
+
+37 Upon this all the host assembled themselves together, and went up into mount Sion.
+
+38 And when they saw the sanctuary desolate, and the altar profaned, and the gates burnt up, and shrubs growing in the courts as in a forest, or in one of the mountains, yes, and the priests’ chambers pulled down;
+
+39 They tore their clothes, and made great lamentation, and cast ashes upon their heads,
+
+40 And fell down flat to the ground upon their faces, and blew an alarm with the trumpets, and cried towards heaven.
+
+41 Then Judas appointed certain men to fight against those that were in the fortress, until he had cleansed the sanctuary.
+
+42 So he chose priests of blameless conversation, such as had pleasure in the law:
+
+43 Who cleansed the sanctuary, and bare out the defiled stones into an unclean place.
+
+44 And when as they consulted what to do with the altar of burnt offerings, which was profaned;
+
+45 They thought it best to pull it down, lest it should be a reproach to them, because the heathen had defiled it: therefore they pulled it down,
+
+46 And laid up the stones in the mountain of the temple in a convenient place, until there should come a prophet to show what should be done with them.
+
+47 Then they took whole stones according to the law, and built a new altar according to the former;
+
+48 And made up the sanctuary, and the things that were within the temple, and hallowed the courts.
+
+49 They made also new holy vessels, and into the temple they brought the candlestick, and the altar of burnt offerings, and of incense, and the table.
+
+50 And upon the altar they burnt incense, and the lamps that were upon the candlestick they lighted, that they might give light in the temple.
+
+```
+
+After retaking Mount Zion and purifying the Temple, a new feast was declared. Today, this feast is called "Hannukah."
+
+```plaintext
+
+59 Moreover Judas and his brethren with the whole congregation of Israel ordained, that the days of the dedication of the altar should be kept in their season from year to year by the space of eight days, from the five and twentieth day of the month Casleu, with mirth and gladness.
+
+```
+
+
+### Tobit
+
+
+
+### Baruch
