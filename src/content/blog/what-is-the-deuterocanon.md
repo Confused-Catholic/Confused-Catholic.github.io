@@ -182,6 +182,110 @@ After retaking Mount Zion and purifying the Temple, a new feast was declared. To
 
 ### Tobit
 
+The Book of Tobit is a beautiful story rooted in metaphysics. Tobit is a man of the tribe of Naphtali who lived under Assyrian captivity. For a quick intro, the Assyrians are killing Israelites left and right. They throw the bodies outside the city walls of Nineveh. Tobit out of love and respect for his people and in defiance of the Assyrian king, goes out at night and buries the bodies of his fallen people. One night, Tobit falls asleep outdoors with his face uncovered. As he lays there sleeping, he gets hit in the eyes with bird droppings, and is blinded.
+
+Meanwhile, in Raguel, lives a woman named Sarah. Sarah is tormented by the demon, Asomodeus. She has been married seven times. All seven times, she has attempted to consummate each marriage. Every time she enters the bedchamber on her wedding night, the demon takes kills the groom.
+
+These two tortured souls both cry out to God in prayer.
+
+Below is Tobit's prayer.
+
+> 2 O Lord, you are just, and all your works and all your ways are mercy and truth, and you judge truly and justly for ever.
+>
+> 3 Remember me, and look on me, punish me not for my sins and ignorances, and the sins of my fathers, who have sinned before you:
+> 
+> 4 For they obeyed not your commandments: therefore you have delivered us for a spoil, and to captivity, and to death, and for a proverb of reproach to all the nations amongst whom we are dispersed.
+>
+> 5 And now your judgements are many and true: deal with me according to my sins and my fathers’: because we have not kept your commandments, neither have walked in truth before you.
+>
+> 6 Now therefore deal with me as seems best to you, and command my spirit to be taken from me, that I may be dissolved, and become earth: for it is profitable for me to die rather than to live, because I have heard false reproaches, and have much sorrow: command therefore that I may now be delivered out of this distress, and go into the everlasting place: turn not your face away from me.
+
+Like Tobit, Sarah also prays for death.
+
+> 11 Then she prayed towards the window, and said, Blessed are you, O Lord my God, and your holy and glorious name is blessed and honourable for ever: let all your works praise you for ever.
+>
+> 12 And now, O Lord, I set I my eyes and my face towards you,
+>
+> 13 And say, Take me out of the earth, that I may hear no more the reproach.
+>
+> 14 You know, Lord, that I am pure from all sin with man,
+>
+> 15 And that I never polluted my name, nor the name of my father, in the land of my captivity: I am the only daughter of my father, neither has he any child to be his heir, neither any near kinsman, nor any son of his alive, to whom I may keep myself for a wife: my seven husbands are already dead; and why should I live? but if it please not you that I should die, command some regard to be had of me, and pity taken of me, that I hear no more reproach.
+
+What an awful heartbreak for these two people. God hears their prayers. However, He does not grant them death.
+
+> 17 And Raphael was sent to heal them both, that is, to scale away the whiteness of Tobit’s eyes, and to give Sara the daughter of Raguel for a wife to Tobias the son of Tobit; and to bind Asmodeus the evil spirit; because she belonged to Tobias by right of inheritance. The selfsame time came Tobit home, and entered into his house, and Sara the daughter of Raguel came down from her upper chamber.
+
+I'm not going to tell the full story. I strongly recommend reading it for yourself. Instead, I'd like to outline some major metaphysical points driven home by just the short verses we've seen here.
+
+- Respect for the dead is not optional. Tobit is considered a righteuous man in his own time. Burying his fallen brothers and sisters is central to this.
+- This is one of the only time in the entirety of the Bible that we see a demon mentioned by name: Asmodeus. This demon, at least to Sarah, is undeniably real. It even speaks to her and taunts her as part of her torments.
+- God is not a cosmic vending machine. You don't input a prayer and get what you want. God hears their prayers for death. He is ever present and all knowing. Rather than killing Tobit and Sarah, God sends Raphael to do His work on earth that they might be healed.
 
 
 ### Baruch
+
+Of the Deuterocanon, this is probably my favorite book. It's incredibly short, only five chapters. According to the book, Baruch wrote this text himself while living in Babylon.
+
+> 4 And in the hearing of the nobles, and of the king’s sons, and in the hearing of the elders, and of all the people, from the lowest to the highest, even of all them that lived at Babylon by the river Sud.
+>
+> 5 Whereupon they wept, fasted, and prayed before the Lord.
+>
+> 6 They made also a collection of money according to every man’s power:
+>
+> 7 And they sent it to Jerusalem to Joachim the high priest, the son of Chelcias, son of Salom, and to the priests, and to all the people which were found with him at Jerusalem,
+>
+> 8 At the same time when he received the vessels of the house of the Lord, that were carried out of the temple, to return them into the land of Juda, the tenth day of the month Sivan, namely, silver vessels, which Sedecias the son of Josias king of Jada had made,
+>
+> 9 After that Nabuchodonosor king of Babylon had carried away Jechonias, and the princes, and the captives, and the mighty men, and the people of the land, from Jerusalem, and brought them to Babylon.
+
+At this point, the Babylonian captivity is in full swing. As the text continues, the people accept their captivity and choose to live under Nebudchadnezzar and not to rebel. Not only that, they want to pray for the king of Babylon. They are interceding for their oppressor. This is a remarkable foretaste of the Passion, when Jesus prays for those who comdemn and crucify Him.
+
+> 11 And pray for the life of Nabuchodonosor king of Babylon, and for the life of Balthasar his son, that their days may be upon earth as the days of heaven:
+>
+> 12 And the Lord will give us strength, and lighten our eyes, and we shall live under the shadow of Nabuchodonosor king of Babylon, and under the shadow of Balthasar his son, and we shall serve them many days, and find favour in their sight.
+
+The text continues as the people pray. The prayer begins with repentance and flows in several different directions. Take a look at the verse below from chapter three. This is a sharp departure from previous theology within the Old Testament. The people are pleading with God to listen to the prayers of dead Israelites. This isn't the Communion of Saints as Catholics and Orthodox know it today, but it's a sharp theological turn in that direction, hundreds of years BC.
+
+This is a pretty strong departure from many notions people still hold on prayer today. The Pope didn't invent prayer for the dead and neither did any of the other Patriarchs.
+
+> 4 O Lord Almighty, you God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before you, and not listened to the voice of you their God: for the which cause these plagues cleave to us.
+
+This is one of the first examples I'm aware of that demonstrates the following points.
+
+- We can pray for the dead.
+- The dead can pray for us.
+
+Yes, I know that the dead aren't explicitly outlined as praying for the Jews in captivity, but they are praying that God turn from His wrath, just as the living are doing in this book. Whether pseudographical or not, intercession for the dead was a common enough practice in Second Temple world that people actually wrote about it hundreds of years before the Crucifixion.
+
+As the text continues, we get further into the weeds.
+
+> 24 O Israel, how great is the house of God! and how large is the place of his possession!
+>
+> 25 Great, and has none end; high, and unmeasurable.
+>
+> 26 There were the giants famous from the beginning, that were of so great stature, and so expert in war.
+>
+> 27 Those did not the Lord choose, neither gave he the way of knowledge to them:
+>
+> 28 But they were destroyed, because they had no wisdom, and perished through their own foolishness.
+
+The passage above is referring to the Nephilim. These are the children of angels and human woman who walked the earth before the Great Flood. The Nephilim are not some grand conspiracy theory, even if YouTubers get paid from pretending they are. The Nephilim are central to many angelology/demonology frameworks we see today. Once again, the Nephilim are not a modern invention. They're a race of beings largely absent from the Bible, but by the Second Temple, there were already elaborate stories about them and they were already a well known part of theological discussion.
+
+The text is venerating wisdom, and it continues. Take note that wisdom is referred to as feminine. This isn't a doctrinal thing, but it definitely shows a different mindset than the ones commonly seen today. To the ancients, God was always masculine, and the wisdom flowing from Him was feminine. The Wisdom of Solomon and the Wisdom of Ben Sirach also refer to wisdom as feminine.
+
+> 32 But he that knows all things knows her, and has found her out with his understanding: he that prepared the earth for evermore has filled it with four-footed beasts:
+>
+> 33 He that sends forth light, and it goes, calls it again, and it obeys him with fear.
+>
+> 34 The stars shined in their watches, and rejoiced: when he calls them, they say, Here we be; and so with cheerfulness they showed light to him that made them.
+>
+> 35 This is our God, and there shall none other be accounted of in comparison of him
+>
+> 36 He has found out all the way of knowledge, and has given it to Jacob his servant, and to Israel his beloved.
+>
+> 37 Afterward did he show himself upon earth, and conversed with men.
+
+Read that last verse again. As previously mentioned, this text predates Christianity as we know it by hundreds of years. Baruch doesn't say "The Messiah will come and overthrow our captors!" Baruch says He showed Himself on earth and conversed with men. Step back and think to the burning bush: Moses cannot look at God directly, lest he die. Baruch says He did show Himself and that He conversed with men. This is like a flashing sign pointing straight at the Incarnation.
+
+We can't say with certainty that Baruch is referring to Jesus. What we can say is that the concept of a God you can see, a God Who speaks with you face to face, was not a foreign one during the Second Temple Period.
