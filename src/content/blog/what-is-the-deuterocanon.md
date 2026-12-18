@@ -40,16 +40,16 @@ I'm honestly not here to debate against any of these arguments. I can't decide w
 
 For various traditions, strict canon lists weren't actually defined until quite some time after the Birth of Christ.
 
-- Rabbinic Judaism: It's widely thought that a formal, authoritative canon list didn't exist until around 200 AD. When you think about it, this makes sense. Ezra and Nehemiah couldn't have been written until after the return from captivity. Today they're part of everybody's canon, but everyone can agree that the Old Testament/TaNaKh was still evolving until sometime around 500 BC. Some people will push back on this but I'd like to say just one thing about that. The Septuagint was translated sometime between 285 and 247 BC. In the Septuagint, we see 1 Esdras (Ezra) and 2 Esdras. 2 Esdras is the book most of us know today as canonical Ezra. 1 Esdras is an interesting piece. It opens with full excerpts dropped in straight from 2 Chronicles. 1 Esdras appears to be an early attempt at circulating Ezra as a formally defined, self-contained book, which makes sense if you're a scholar commissioned to translate the Tanakh into a new language (like the ones who translated the Septuagint).
+- Rabbinic Judaism: It's widely thought that a formal, authoritative canon list didn't exist until around 200 AD. When you think about it, this makes sense. Ezra and Nehemiah couldn't have been written until after the return from captivity. Some people will push back on this but I'd like to say just one thing about that. The Septuagint was translated sometime between 285 and 247 BC. In the Septuagint, we see 1 Esdras (Ezra) and 2 Esdras. 2 Esdras is the book most of us know today as canonical Ezra. 1 Esdras is an interesting piece. It opens with full excerpts dropped in straight from 2 Chronicles. 1 Esdras appears to be an early attempt at circulating Ezra as a formally defined, self-contained book, which makes sense if you're a scholar commissioned to translate the Tanakh into a new language (like the ones who translated the Septuagint).
 - Roman Catholicism: The canon list in its current form wasn't formalized until the Council of Trent, in 1500s. Before this, Catholic canon looked even more similar to that of the Orthodox Churches. Trent didn't invent canon. In fact, Trent narrowed down a somewhat loose and fluid list of writings into the carefully curated list of books that Catholics see today.
 - Greek Orthodoxy: Canon lists were determined at a handful of synods/councils between 382 and 419. These lists included the books listed in the [table below](#the-deuterocanon-across-a-variety-of-apostolic-churches). Today, Orthodox traditions include the Catholic Deuterocanon as well as several other books which Catholics have now excluded. Where Trent focused on fine curation, the Orthodox canon appears to prioritize preservation over polish. Greek tradition uses the Septuagint Old Testament. The inclusion of both 1 Esdras and 2 Esdras also provides insight into this. Both books tell essentially the same story. One is significantly more polished than the other. The less polished one contains some additional context, but still tells more or less the same story.
-- Ethiopian Orthodoxy: This list was never formally decreed, but is traditionally believed to have been standardized between 1400 and 1600. The books themselves are much older than that. In fact, much their Old Testament is believed to have traveled home with the Queen of Sheba after she visited King Solomon. As time progressed, Beta Israel maintained continued contact with Israel Proper. One would infer that as texts were updated in Jerusalem, they would have been routinely updated in Ethiopia as well. This couldn't have taken place all at once. The Psalms weren't finished until after Solomon's death, let alone the rest of the Tanakh.
+- Ethiopian Orthodoxy: This list was never formally decreed, but is traditionally believed to have been standardized between 1400 and 1600. The books themselves are much older than that. In fact, much of their Old Testament is believed to have traveled home with the Queen of Sheba after she visited King Solomon. As time progressed, Beta Israel maintained continued contact with Israel Proper. One would infer that as texts were updated in Jerusalem, they would have been routinely updated in Ethiopia as well. This couldn't have taken place all at once. The Psalms weren't finished until after Solomon's death, let alone the rest of the Tanakh.
 
 
 
 ## The Deuterocanon across a variety of Apostolic Churches
 
-Below is a non-exhaustive list of Deuterocanon. As an interesting side note, Rabbinic Judaism does not treat these texts as Divinely inspired, but Jewish tradition has also preserved many of these texts over the ages. In fact, [Sefaria preserves many of these texts](https://www.sefaria.org/texts/Second%20Temple). These books are historically significant at the very least, and should be treated as such. Kabbalistic tradition doesn't call Enoch heretical. It calls him Metatron.
+Below is a non-exhaustive list of Deuterocanon. As an interesting side note, Rabbinic Judaism does not treat these texts as Divinely inspired, but Jewish tradition has also preserved many of these texts over the ages. In fact, [Sefaria makes many of these texts accessible to anyone who wants to read them](https://www.sefaria.org/texts/Second%20Temple). These books are historically significant at the very least, and should be treated as such. Kabbalistic tradition doesn't call Enoch heretical. It calls him Metatron.
 
 I haven't included every branch of Apostolic Christianity here, and there's a real chance I'm missing something from the Ethiopian and Greek canons. I'm just trying to highlight the fact the Deuterocanon isn't a strict set of "banned books" or heretical books that the Pope added to disparage or subjugate people. These books have been considered canon in their respective Churches for millennia.
 
@@ -89,7 +89,7 @@ Readers should note that some spellings are a bit awkward. These excerpts come f
 ![1 Maccabees from the Codex Sinaiticus](/blog-images/what-is-the-deuterocanon/maccabees-fragment.png)
 *source: https://commons.wikimedia.org/wiki/File:Ende_1_Makkab%C3%A4er.jpg*
 
-The Maccabean literature shows us very important history during the Second Temple Period. It reads like Kings and Chronicles with additional Hellenistic flair. A couple centuries after King Cyrus and King Darius helped facilitate the rebuilding of the Temple, Alexander the Great forged the largest empire the world had ever seen. When he died, his empire was divided into a handful of different kingdoms. The Kingdom of Lysimachus was shortlived. It got swallowed up by the Ptolemaic Kingdom. Bactria sort of became its own little isolated world. Then the Ptolemies and Seleucids spent centuries fighting over Coele-Syria and Judea, constantly passing these two territories back and forth as wars were won and lost.
+The Maccabean literature shows us very important history during the Second Temple Period. It reads like Kings and Chronicles with additional Hellenistic flair. A couple centuries after King Cyrus and King Darius helped facilitate the rebuilding of the Temple, Alexander the Great forged the largest empire the world had ever seen. When he died, his empire was divided into a handful of different kingdoms. The Kingdom of Lysimachus was shortlived. It got swallowed up by the Ptolemaic Kingdom. Bactria sort of became its own little isolated world. Then the Ptolemies and Seleucids spent centuries fighting for dominance.
 
 By the time 1 Maccabees took place, the near east wound up with three longterm kingdoms.
 
@@ -202,11 +202,11 @@ By the time of Jesus' ministry, the Temple Priesthood was a hotly debated topic 
 ![A fragment of Tobit from the Dead Sea Scrolls](/blog-images/what-is-the-deuterocanon/tobit-fragment.png)
 *source: https://www.deadseascrolls.org.il/explore-the-archive/image/B-359919*
 
-The Book of Tobit is a beautiful story rooted in metaphysics and mercy. According to the text, Tobit was a man of the tribe of Naphtali who lived under Assyrian captivity. For a quick intro, the Assyrians are killing Israelites left and right. They throw the bodies outside the city walls of Nineveh. Tobit, out of love and respect for his people, and in defiance of the Assyrian king, goes out at night and buries the bodies of fallen Israelites.
+The Book of Tobit is a beautiful story rooted in metaphysics and mercy. According to the text, Tobit was a man of the tribe of Naphtali living under Assyrian captivity. For a quick intro, the Assyrians are killing Israelites left and right. They throw the bodies outside the city walls of Nineveh. Tobit, out of love and respect for his people, and in defiance of the Assyrian king, goes out at night and buries the bodies of fallen Israelites.
 
 One night, Tobit falls asleep outdoors with his face uncovered. As he lays there sleeping, he gets hit in the eyes with bird droppings. He goes blind.
 
-Meanwhile, in Ecbatana, there lives a woman named Sarah. Sarah is tormented by the demon, Asmodeus. She has been married seven times. All seven times, she has attempted to consummate each marriage. Every time she enters the bedchamber on her wedding night, the demon takes kills the groom.
+Meanwhile, in Ecbatana, there lives a woman named Sarah. Sarah is tormented by the demon, Asmodeus. She has been married seven times. All seven times, she has attempted to consummate each marriage. Every time she enters the bedchamber on her wedding night, the demon kills the groom.
 
 These two tortured souls both cry out to God in prayer.
 
@@ -249,7 +249,7 @@ I'm not going to tell the full story. I strongly recommend reading it for yourse
 
 ![Baruch from the Codex Alexandrinus](/blog-images/what-is-the-deuterocanon/baruch-fragment.png)
 
-Of the Deuterocanon, this is probably my favorite book. It's incredibly short, only five chapters. According to the book, Baruch wrote the text himself while living in Babylon.
+Of the Deuterocanon, this is probably my favorite book. It's incredibly short, only five chapters. According to the text, Baruch wrote it himself while living in Babylon.
 
 > 4 And in the hearing of the nobles, and of the king’s sons, and in the hearing of the elders, and of all the people, from the lowest to the highest, even of all them that lived at Babylon by the river Sud.
 >
@@ -271,7 +271,7 @@ At this point, the Babylonian captivity is in full swing. As the text continues,
 
 The text continues as the people pray. The prayer begins with repentance and flows in several different directions. Take a look at the verse below from chapter three. This is a sharp departure from previous theology within the Old Testament. The people are pleading with God to listen to the prayers of dead Israelites. This isn't the Communion of Saints as Catholics and Orthodox know it today, but it's a sharp theological turn in that direction, hundreds of years BC.
 
-This is a pretty strong departure from many notions people still hold on prayer today. Intercession for the dead is not a new concept. Neither was the concept of people praying after death. This was common enough during Babylonian captivity that people wrote about it.
+Intercession for the dead is not a new concept. Neither was the concept of people praying after death. This was common enough during Babylonian captivity that people wrote about it.
 
 > 4 O Lord Almighty, you God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before you, and not listened to the voice of you their God: for the which cause these plagues cleave to us.
 
@@ -310,6 +310,8 @@ The text is venerating wisdom, and it continues. Take note that wisdom is referr
 >
 > 37 Afterward did he show himself upon earth, and conversed with men.
 
-Read that last verse again. As previously mentioned, this text predates Christianity as we know it by hundreds of years. Baruch doesn't say "The Messiah will come and overthrow our captors!" Baruch says He showed Himself on earth and conversed with men. Think back to the burning bush: Moses cannot look at God directly, lest he die. Baruch says He did show Himself and that He conversed with men. This implies a God we can not only talk to, but see.
+Read that last verse again. As previously mentioned, this text predates Christianity as we know it by hundreds of years. Baruch doesn't say "The Messiah will come and overthrow our captors!"
 
-We can't say with certainty that Baruch is referring to Jesus. What we can say is that the concept of a God you can see, a God Who speaks with you face to face, was not a foreign one during the Second Temple Period.
+Baruch says He showed Himself on earth and conversed with men. Think back to the burning bush: Moses cannot look at God directly, lest he die. Baruch says He did show Himself and that He conversed with men.
+
+We can't say with certainty that Baruch is referring to Jesus. What we can say is that the concept of a God you can look at and see, a God Who speaks with you face to face, was not a foreign one during the Second Temple Period.
