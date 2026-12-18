@@ -86,7 +86,7 @@ Readers should note that some spellings are a bit awkward. These excerpts come f
 
 ### Maccabees
 
-![1 Maccabees from the Codex Sinaiticus](/public/blog-images/what-is-the-deuterocanon/maccabees-fragment.png)
+![1 Maccabees from the Codex Sinaiticus](/blog-images/what-is-the-deuterocanon/maccabees-fragment.png)
 *source: https://commons.wikimedia.org/wiki/File:Ende_1_Makkab%C3%A4er.jpg*
 
 The Maccabean literature shows us very important history during the Second Temple Period. It reads like Kings and Chronicles with additional Hellenistic flair. A couple centuries after King Cyrus and King Darius helped facilitate the rebuilding of the Temple, Alexander the Great forged the largest empire the world had ever seen. When he died, his empire was divided into a handful of different kingdoms. The Kingdom of Lysimachus was shortlived. It got swallowed up by the Ptolemaic Kingdom. Bactria sort of became its own little isolated world. Then the Ptolemies and Seleucids spent centuries fighting over Coele-Syria and Judea, constantly passing these two territories back and forth as wars were won and lost.
@@ -199,7 +199,7 @@ By the time of Jesus' ministry, the Temple Priesthood was a hotly debated topic 
 
 ### Tobit
 
-![A fragment of Tobit from the Dead Sea Scrolls](/public/blog-images/what-is-the-deuterocanon/tobit-fragment.png)
+![A fragment of Tobit from the Dead Sea Scrolls](/blog-images/what-is-the-deuterocanon/tobit-fragment.png)
 *source: https://www.deadseascrolls.org.il/explore-the-archive/image/B-359919*
 
 The Book of Tobit is a beautiful story rooted in metaphysics and mercy. According to the text, Tobit was a man of the tribe of Naphtali who lived under Assyrian captivity. For a quick intro, the Assyrians are killing Israelites left and right. They throw the bodies outside the city walls of Nineveh. Tobit, out of love and respect for his people, and in defiance of the Assyrian king, goes out at night and buries the bodies of fallen Israelites.
