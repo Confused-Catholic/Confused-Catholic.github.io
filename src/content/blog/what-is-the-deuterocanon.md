@@ -247,6 +247,8 @@ I'm not going to tell the full story. I strongly recommend reading it for yourse
 
 ### Baruch
 
+![Baruch from the Codex Alexandrinus](/blog-images/what-is-the-deuterocanon/baruch-fragment.png)
+
 Of the Deuterocanon, this is probably my favorite book. It's incredibly short, only five chapters. According to the book, Baruch wrote the text himself while living in Babylon.
 
 > 4 And in the hearing of the nobles, and of the king’s sons, and in the hearing of the elders, and of all the people, from the lowest to the highest, even of all them that lived at Babylon by the river Sud.
