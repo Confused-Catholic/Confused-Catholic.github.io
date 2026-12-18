@@ -86,6 +86,9 @@ Readers should note that some spellings are a bit awkward. These excerpts come f
 
 ### Maccabees
 
+![1 Maccabees from the Codex Sinaiticus](/public/blog-images/what-is-the-deuterocanon/maccabees-fragment.png)
+*source: https://commons.wikimedia.org/wiki/File:Ende_1_Makkab%C3%A4er.jpg*
+
 The Maccabean literature shows us very important history during the Second Temple Period. It reads like Kings and Chronicles with additional Hellenistic flair. A couple centuries after King Cyrus and King Darius helped facilitate the rebuilding of the Temple, Alexander the Great forged the largest empire the world had ever seen. When he died, his empire was divided into a handful of different kingdoms. The Kingdom of Lysimachus was shortlived. It got swallowed up by the Ptolemaic Kingdom. Bactria sort of became its own little isolated world. Then the Ptolemies and Seleucids spent centuries fighting over Coele-Syria and Judea, constantly passing these two territories back and forth as wars were won and lost.
 
 By the time 1 Maccabees took place, the near east wound up with three longterm kingdoms.
