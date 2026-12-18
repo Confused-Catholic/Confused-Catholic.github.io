@@ -63,7 +63,7 @@ I haven't included every branch of Apostolic Christianity here, and there's a re
 | Wisdom of Solomon | Yes                        |  Yes                      |  Yes                  |
 | Wisdom of Sirach  | Yes                        |  Yes                      |  Yes                  |
 |Additions to Esther| Yes                        |  Yes                      |  Yes                  |
-|Additions to Danial| Yes                        |  Yes                      |  Yes                  |
+|Additions to Daniel| Yes                        |  Yes                      |  Yes                  |
 | 1 Maccabees       | Yes                        |  Yes                      |  Yes                  |
 | 2 Maccabees       | Yes                        |  Yes                      |  Yes                  |
 | 3 Maccabees       | No                         | Sometimes                 |  No                   |
@@ -195,6 +195,9 @@ By the time of Jesus' ministry, the Temple Priesthood was a hotly debated topic 
 
 
 ### Tobit
+
+![A fragment of Tobit from the Dead Sea Scrolls](/public/blog-images/what-is-the-deuterocanon/tobit-fragment.png)
+*source: https://www.deadseascrolls.org.il/explore-the-archive/image/B-359919*
 
 The Book of Tobit is a beautiful story rooted in metaphysics and mercy. According to the text, Tobit was a man of the tribe of Naphtali who lived under Assyrian captivity. For a quick intro, the Assyrians are killing Israelites left and right. They throw the bodies outside the city walls of Nineveh. Tobit, out of love and respect for his people, and in defiance of the Assyrian king, goes out at night and buries the bodies of fallen Israelites.
 
