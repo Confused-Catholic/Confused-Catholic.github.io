@@ -26,8 +26,8 @@ tags:
   - Hebrew Canon
   - Orthodox Canon
   - Protestant Canon
-heroImage: "" ######## <----------------UPDATE THIS
-heroImageAlt: "" ######## <----------------UPDATE THIS
+heroImage: "/blog-images/what-is-the-deuterocanon/book-of-war-fragment.png"
+heroImageAlt: "A fragment of the Book of War from https://www.deadseascrolls.org.il/featured-scrolls"
 ---
 
 The Deuterocanon, or as Protestants call it, the Apocrypha, is a set of widely circulated religious texts from the Second Temple Period. Their exclusion usually circles around the following arguments.
