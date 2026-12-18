@@ -26,7 +26,7 @@ tags:
   - Hebrew Canon
   - Orthodox Canon
   - Protestant Canon
-heroImage: "/blog-images/what-is-the-deuterocanon/book-of-war-fragment.png"
+heroImage: "https://www.confusedcatholic.com/blog-images/what-is-the-deuterocanon/book-of-war-fragment.png"
 heroImageAlt: "A fragment of the Book of War from https://www.deadseascrolls.org.il/featured-scrolls"
 ---
 
