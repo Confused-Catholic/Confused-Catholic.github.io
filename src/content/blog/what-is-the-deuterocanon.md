@@ -200,6 +200,7 @@ By the time of Jesus' ministry, the Temple Priesthood was a hotly debated topic 
 ### Tobit
 
 ![A fragment of Tobit from the Dead Sea Scrolls](/blog-images/what-is-the-deuterocanon/tobit-fragment.png)
+
 *source: https://www.deadseascrolls.org.il/explore-the-archive/image/B-359919*
 
 The Book of Tobit is a beautiful story rooted in metaphysics and mercy. According to the text, Tobit was a man of the tribe of Naphtali living under Assyrian captivity. For a quick intro, the Assyrians are killing Israelites left and right. They throw the bodies outside the city walls of Nineveh. Tobit, out of love and respect for his people, and in defiance of the Assyrian king, goes out at night and buries the bodies of fallen Israelites.
