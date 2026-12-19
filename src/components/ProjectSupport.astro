@@ -1,0 +1,43 @@
+<div class="support-ui">
+
+        <button onclick="document.getElementById('project-support').hidden = !document.getElementById('project-support').hidden">Subscribe</button>
+    
+        <div id="project-support" hidden>
+            <h3>Become a Sustainer</h3>
+            <h4>Subscribe with PayPal</h4>
+            <div>
+                <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+                <input type="hidden" name="cmd" value="_s-xclick" />
+                <input type="hidden" name="hosted_button_id" value="UK2T47VFFGLD8" />
+                <input type="hidden" name="currency_code" value="USD" />
+                <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_subscribe_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Subscribe" />
+                </form>
+            </div>
+
+            <h4>Subscribe with Stripe</h4>
+            <div>
+                <script async src="https://js.stripe.com/v3/buy-button.js"></script>
+
+                <stripe-buy-button
+                    buy-button-id="buy_btn_1Uo3H8Q9T4gY3FZhjHm6p6mM"
+                    publishable-key="pk_live_51SZcnSQ9T4gY3FZhyux9VMoRF0muH2WpzSGVwCD5v7B1CkdhFL3T4CwDhE4wj9Ryu8QYBTGGZjFukslAmhCFVO3I00HHZww3vf"
+                >
+                </stripe-buy-button>
+            </div>
+        </div>
+</div>
+
+<style>
+    .support-ui {
+        text-align: center;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+
+    button {
+        background-color: white;
+        font-size: 20px;
+        border-radius: 5px;
+        border-color: blue;
+    }
+</style>
